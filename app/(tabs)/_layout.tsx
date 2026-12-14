@@ -8,18 +8,45 @@ export default function TabsLayout(){
 
 
     return (
-        <Tabs 
-        screenOptions={{
-            headerShown: false, 
-            headerShadowVisible: false,
-            tabBarStyle: {
-                borderTopWidth: 0,
-                boxShadow: 'none',
-                height:'auto'
-            },
-        }}
-        
-        >
+
+<Tabs
+  screenOptions={{
+    headerShown: false,
+    headerShadowVisible: false,
+
+    tabBarStyle: {
+      borderTopWidth: 0,
+      elevation: 0, 
+      shadowOpacity: 0, 
+      height: 64,
+      position: 'absolute',
+      bottom: 16,
+      left: 20, 
+      right: 20,
+      borderRadius: 32,
+      paddingBottom: 0, 
+      marginHorizontal: 30
+    },
+
+    tabBarItemStyle: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      height: 64,
+      paddingVertical: 0,
+    },
+
+    tabBarIconStyle: {
+      marginTop: 0,
+      marginBottom: 2,
+    },
+
+    tabBarLabelStyle: {
+      marginBottom: 0,
+      fontSize: 12,
+    },
+  }}
+>
+
             <Tabs.Screen
             name="camera"
             options={{
